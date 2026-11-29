@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerpickup",
+  "version": "${version}",
+  "name": "Villager Pickup",
+  "description": "Sneak + right-click a villager to pick it up as an item (trades, profession, XP, name and inventory are kept). Right-click a block with the item to place it back. Inspired by Simple Villagers by samo_lego.",
+  "authors": [ "You" ],
+  "license": "MIT",
+  "icon": "assets/villagerpickup/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "org.villagerpickup.VillagerPickup" ]
+  },
+  "mixins": [ "villagerpickup.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
